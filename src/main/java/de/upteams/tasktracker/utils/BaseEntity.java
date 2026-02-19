@@ -20,7 +20,7 @@ public abstract class BaseEntity implements EntityId {
             name = "id",
             updatable = false,
             nullable = false,
-            columnDefinition = "BINARY(16"
+            columnDefinition = "BINARY(16)"
     )
     @Setter(AccessLevel.NONE)
     protected UUID id;
